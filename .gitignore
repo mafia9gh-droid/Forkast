@@ -1,12 +1,32 @@
+
+# Python
 .venv/
+venv/
 __pycache__/
 *.pyc
+
+# Environment and secrets
 .env
+.streamlit/secrets.toml
 
-data/videos/*
-data/images/*
-data/labels/*
-outputs/
-
+# Model weights
 *.pt
-*.pth
+*.onnx
+
+# Media files
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Datasets and generated results
+data/
+outputs/
+models/
+
+# Temporary files
+*.tmp
+*.log
+
+# IDE
+.vscode/
